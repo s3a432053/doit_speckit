@@ -1,50 +1,43 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Version change: placeholder → 1.0.0
+- Modified principles: placeholder template → clean code, simple user experience, responsive design, minimal dependencies, forbidden tests
+- Added sections: Technology Constraints, Development Workflow
+- Removed placeholders and template guidance
+- Templates updated: .specify/templates/plan-template.md ✅, .specify/templates/spec-template.md ✅, .specify/templates/tasks-template.md ✅
+- Follow-up TODOs: none
+-->
+
+# Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Clean Code
+Every code path must be easy to read, maintain, and reason about. Components and pages must avoid unnecessary complexity, use clear naming, keep behavior explicit, and prefer straightforward implementation over cleverness.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Simple User Experience
+The application must prioritize a frictionless, intuitive user flow. UI and interactions should be easy to understand, minimize choices, and make the core task obvious without extra explanation.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Responsive Design
+The interface must adapt gracefully across screen sizes and device types. Layouts, typography, and controls must work on mobile, tablet, and desktop with touch-friendly spacing and fast visual response.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Minimal Dependency Footprint
+Only the versions of Next.js, React, and Tailwind declared in `package.json` may be used. No additional runtime frameworks, UI libraries, or non-essential dependencies are permitted unless explicitly approved by amendment.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Forbidden Tests (NON-NEGOTIABLE)
+Any form of unit, integration, or end-to-end testing is strictly prohibited. This rule supersedes all other guidance; no test files, test frameworks, or test execution steps are allowed in the repository.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Technology Constraints
+The project must build and run with the exact package versions declared in `package.json` for Next.js, React, and Tailwind. Dependency additions are limited to necessary build/runtime support for those packages only.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Development must focus on clean implementation, manual validation, and code review. No testing artifacts or verification gates based on automated tests may be introduced. Code reviews must confirm compliance with these principles before merging.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes other workflow guidance for this repository. Amendments require a documented rationale, a version update, and a review step that verifies the new rule does not contradict the prohibitions already established.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- All pull requests MUST include a compliance summary explaining how the changes preserve clean code, simple UX, responsive design, minimal dependencies, and the no-tests mandate.
+- Any proposed dependency addition MUST reference the exact package version from `package.json` and be approved by amendment.
+- No automated testing rule changes may be made without a formal constitution amendment.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-06-15 | **Last Amended**: 2026-06-15
